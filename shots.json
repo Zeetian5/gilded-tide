@@ -1,0 +1,6 @@
+{
+  "cover": "1-cover.jpg",
+  "shots": ["1-cover.jpg", "2-shop.jpg", "3-night.jpg", "4-landed.jpg"],
+  "width": 1280,
+  "height": 800
+}
